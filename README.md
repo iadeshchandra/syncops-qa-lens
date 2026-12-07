@@ -16,9 +16,13 @@ measured or not checked — never guessed.
 
 ## Status
 
-**Built locally; test battery green (see below). NOT pushed to GitHub,
-NOT released, NOT submitted to the Chrome Web Store.** Repo, release
-and store submission are separate steps — see
+**Pushed to GitHub; v1.0.0 released 2026-12-07 —
+https://github.com/iadeshchandra/syncops-qa-lens/releases/tag/v1.0.0
+(ZIP 35,537 B, verified via the GitHub API). NOT submitted to the
+Chrome Web Store yet.** The public repo is
+https://github.com/iadeshchandra/syncops-qa-lens (source on main at
+commit 3db94de6; the four PNG icons travel inside the release ZIP).
+Store submission is an owner-hand step — see
 `QA-LENS-FEATURE-PLAN-2026-12-07.md` and `test/OWNER-TEST.md`.
 
 ## What V1 does

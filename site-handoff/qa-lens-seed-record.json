@@ -11,13 +11,13 @@
     "current_version": "1.0.0",
     "download_label": "Download the extension (.zip)",
     "github_repo_url": "https://github.com/iadeshchandra/syncops-qa-lens",
-    "github_repo_url_note": "PENDING — the repo and release are not live yet. The local v1.0.0 source and ZIP are built and test-green (115/115); the push waits on the owner's approval. Do NOT present this URL as verified until the QA Lens chat confirms the repo is public and the release asset is live. Feeds the page's 'Read the code yourself' link once live.",
+    "github_repo_url_note": "Verified public repo URL (source on main at commit 3db94de62297d36845670a6e842130afcf8f9d47 — v1.0.0 source, manifest read back from GitHub). Feeds the page's 'Read the code yourself' link.",
     "store_chip_text": "Store listing in preparation",
     "store_status": "pre-store",
     "store_url": null,
     "store_url_note": "Null until the Chrome Web Store listing is public. Set together with store_status: 'live' in the same console save — the flip is data-only. Owner-hand gates before it: his in-Chrome load test, his one-time Chrome Web Store developer registration (one registration covers all SyncOps extensions), submission and Google's review.",
-    "zip_url": null,
-    "zip_url_note": "PENDING — fill verbatim from the verified live GitHub Release asset after the owner-approved push; never construct it. Local ZIP already built: syncops-qa-lens-v1.0.0.zip, 35,537 B, sha256 1bbb621a999250b56ec4b590e674e852a71f5fadea394cd232f8adaa8e4dfcbe. The download button must NOT ship until this field holds the verified live asset URL."
+    "zip_url": "https://github.com/iadeshchandra/syncops-qa-lens/releases/download/v1.0.0/syncops-qa-lens-v1.0.0.zip",
+    "zip_url_note": "VERIFIED live GitHub Release v1.0.0 asset URL (release tag v1.0.0, 2026-12-07, 35,537 B, sha256 1bbb621a999250b56ec4b590e674e852a71f5fadea394cd232f8adaa8e4dfcbe, verified via the GitHub API). The download button may now ship on this URL — the audit hold is lifted."
   },
   "features": {
     "entries": [
@@ -90,7 +90,7 @@
     "features_note": "Seed for the console `ext_features` collection (console-sovereign registry, per CONSOLE-SYSTEM-SPEC-2026-12-05.md). Source: features.js in the extension package — the labels are the shipped registry labels. Fail-open is absolute: no config, malformed config, enforcement off, unknown id — every one answers TRUE. Enforcement is OFF in v1.0.0; nothing is locked behind a payment. The two `future` entries (branded_reports, hosted_links) are in the registry so the console can plan continuity — they are NOT working features in v1.0.0 and the page must not promise them. A re-check diff is planned on the same continuity line and is not registered until it ships."
   },
   "handoff": {
-    "audit_hold": "ACTIVE — download button must NOT ship: distribution.zip_url is null because the GitHub repo + v1.0.0 release are not live yet (push pending owner approval). The local ZIP is built (syncops-qa-lens-v1.0.0.zip, 35,537 B, sha256 1bbb621a999250b56ec4b590e674e852a71f5fadea394cd232f8adaa8e4dfcbe). When the release ships, fill zip_url verbatim from the verified live asset in one console save with the changelog check, and only then lift this hold.",
+    "audit_hold": "LIFTED 2026-12-07: v1.0.0 released (tag v1.0.0, commit 3db94de6, ZIP 35,537 B, verified via the GitHub API) — distribution.zip_url now carries the verified live asset URL, so the SyncOps chat may ship the /extensions/qa-lens download button from this record.",
     "for": "SyncOps Studio chat (site owner / integrator) — pour this JSON into the console's `extensions` record for QA Lens. Content + data only — not a site push, not a console write.",
     "prepared": "2026-12-07",
     "prepared_by": "QA Lens chat",
