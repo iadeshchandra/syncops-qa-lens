@@ -1,0 +1,6 @@
+/* QA Lens by SyncOps — side-panel styles (v1.0.0). The panel is a full-height workspace, not a 420px popup. */
+body { width: 100%; }
+.history-item { padding: 10px 0; border-bottom: 1px solid #f1f5f9; }
+.history-item .h-title { font-weight: 600; word-break: break-word; }
+.history-item .h-meta { font-size: 12px; color: #64748b; word-break: break-all; }
+.history-item .h-actions { display: flex; gap: 8px; margin-top: 4px; }

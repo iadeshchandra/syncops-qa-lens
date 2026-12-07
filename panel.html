@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>QA Lens — workspace</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="brandbar">
+    <div class="brandtext">
+      <h1>QA Lens — workspace</h1>
+      <p class="tagline">Client QA reports in one click</p>
+    </div>
+  </header>
+  <main>
+    <button id="captureBtn" class="btn primary" type="button">Capture this page</button>
+    <p id="status" class="status" role="status"></p>
+
+    <h2 class="group-title">Reports on this device</h2>
+    <div id="history"></div>
+    <p class="q-note">History is stored only in this browser (chrome.storage.local), newest first, up to 10 reports — the oldest is dropped when the cap is reached. Nothing is uploaded anywhere. Deleting a report here deletes it from this device only.</p>
+
+    <section class="honesty" aria-label="Honest limits">
+      <h2>Honest limits</h2>
+      <p>The panel runs the same capture as the popup. Nothing is monitored in the background — a capture runs only when you click. Console entries cover the period from when QA Lens was opened on the page; earlier history cannot be recovered. A report whose stitching could not complete carries a viewport screenshot and says so on its face.</p>
+    </section>
+  </main>
+  <script src="capture.js"></script>
+  <script src="snapshot.js"></script>
+  <script src="format.js"></script>
+  <script src="features.js"></script>
+  <script src="capture-ui.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

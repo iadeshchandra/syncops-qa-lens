@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Checkout — Example Store</title>
+  <meta name="description" content="A healthy example checkout page with working tracking, used as the good fixture for QA Lens tests.">
+  <link rel="canonical" href="https://example.com/checkout">
+  <meta name="robots" content="index, follow">
+  <script src="https://www.googletagmanager.com/gtm.js?id=GTM-ABC123"></script>
+</head>
+<body>
+  <h1>Checkout</h1>
+  <h2>Payment</h2>
+  <p>Pay securely. This fixture page is healthy: vitals inside the published thresholds, tags firing, no console errors, no failed requests.</p>
+  <img src="/images/secure.png" alt="Secure payment badge" width="200" height="80">
+  <img src="/images/card.png" alt="Accepted cards" width="200" height="80">
+  <!--
+    SIMULATED RUNTIME DATA: the JSON block below stands in for what
+    collector.js would observe in a real browser (performance entries,
+    page globals, console buffer). It is test data, not a real capture.
+  -->
+  <script type="application/json" id="fixture-snapshot">
+  {
+    "url": "https://example.com/checkout",
+    "title": "Checkout — Example Store",
+    "capturedAt": "2026-12-07T10:00:00.000Z",
+    "userAgent": "Mozilla/5.0 (fixture)",
+    "viewport": {"innerWidth": 1440, "innerHeight": 900, "devicePixelRatio": 1, "scrollWidth": 1440, "scrollHeight": 2200},
+    "meta": {"description": "A healthy example checkout page with working tracking, used as the good fixture for QA Lens tests.", "robots": "index, follow", "viewport": "width=device-width, initial-scale=1", "canonical": "https://example.com/checkout"},
+    "headings": [{"level": 1, "text": "Checkout"}, {"level": 2, "text": "Payment"}],
+    "images": {"total": 2, "withAlt": 2, "missingAlt": 0, "emptyAlt": 0},
+    "scripts": ["https://www.googletagmanager.com/gtm.js?id=GTM-ABC123"],
+    "resources": [
+      {"name": "https://example.com/app.js", "initiatorType": "script", "responseStatus": 200, "durationMs": 120},
+      {"name": "https://www.google-analytics.com/g/collect?v=2&tid=G-GOOD1234", "initiatorType": "fetch", "responseStatus": 204, "durationMs": 60},
+      {"name": "https://example.com/images/secure.png", "initiatorType": "img", "responseStatus": 200, "durationMs": 40}
+    ],
+    "vitals": {"lcp": 1800, "cls": 0.04, "inp": 120, "fcp": 900, "ttfb": 320},
+    "console": {"capturedFromInjection": true, "installedAt": "2026-12-07T10:00:00.000Z", "entries": []},
+    "networkFailures": [],
+    "tracking": {
+      "gtmContainers": ["GTM-ABC123"], "gtmLoadCount": 1,
+      "ga4Ids": ["G-GOOD1234"], "adsIds": [], "ga4Fired": true,
+      "meta": {"ids": ["111222333444555"], "initCount": 1, "events": ["PageView"], "fired": true},
+      "tiktok": {"ids": [], "fired": false},
+      "pinterest": {"ids": [], "fired": false},
+      "dataLayerPresent": true, "dataLayerEvents": ["page_view"],
+      "consent": {"state": "granted", "detail": "ad_storage=granted, analytics_storage=granted"}
+    }
+  }
+  </script>
+</body>
+</html>

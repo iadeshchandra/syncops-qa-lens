@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>QA Lens report</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <main class="report-page">
+    <header>
+      <h1 id="reportTitle">QA Lens — client QA report</h1>
+      <p id="metaLine" class="host"></p>
+      <p class="q-note">Generated with QA Lens by SyncOps. Click the screenshot to pin a comment. Print this page or save it as a PDF from your browser's print dialog — the pins and comments print with it. No account was needed to make this report, and none is needed to read it.</p>
+    </header>
+    <div id="actions" class="no-print">
+      <div class="export-row">
+        <button id="printBtn" class="btn primary" type="button">Print / save as PDF</button>
+        <button id="copyBtn" class="btn secondary" type="button">Copy as plain text</button>
+        <button id="downloadBtn" class="btn secondary" type="button">Download screenshot</button>
+        <button id="pinsToggleBtn" class="btn secondary" type="button">Hide pins</button>
+      </div>
+    </div>
+    <p id="status" class="status" role="status"></p>
+    <div id="reportRoot"></div>
+    <footer class="foot">
+      <p>Need the tracking behind this page verified and fixed? SyncOps Studio Deep Test — from $490.</p>
+      <p>Generated with QA Lens by SyncOps — syncopsstudio.web.app</p>
+    </footer>
+  </main>
+  <script src="capture.js"></script>
+  <script src="snapshot.js"></script>
+  <script src="format.js"></script>
+  <script src="features.js"></script>
+  <script src="capture-ui.js"></script>
+  <script src="report.js"></script>
+</body>
+</html>

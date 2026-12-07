@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Broken Landing Page With A Rather Long Title That Will Be Cut Off In Search Results</title>
+  <link rel="canonical" href="https://example.com/landing">
+  <script src="https://www.googletagmanager.com/gtm.js?id=GTM-BAD999"></script>
+  <script src="https://www.googletagmanager.com/gtm.js?id=GTM-BAD999"></script>
+</head>
+<body>
+  <h1>Landing</h1>
+  <h1>Another main heading</h1>
+  <h3>Skipped a level</h3>
+  <p>A broken fixture page: slow, shifting, erroring, with failed requests and a duplicate GTM install.</p>
+  <img src="/images/hero.png">
+  <img src="/images/proof.png">
+  <img src="/images/logo.png" alt="Example logo">
+  <!--
+    SIMULATED RUNTIME DATA: the JSON block below stands in for what
+    collector.js would observe in a real browser (performance entries,
+    page globals, console buffer). It is test data, not a real capture.
+  -->
+  <script type="application/json" id="fixture-snapshot">
+  {
+    "url": "https://example.com/landing",
+    "title": "Broken Landing Page With A Rather Long Title That Will Be Cut Off In Search Results",
+    "capturedAt": "2026-12-07T10:05:00.000Z",
+    "userAgent": "Mozilla/5.0 (fixture)",
+    "viewport": {"innerWidth": 390, "innerHeight": 844, "devicePixelRatio": 2, "scrollWidth": 390, "scrollHeight": 5400},
+    "meta": {"description": null, "robots": null, "viewport": "width=device-width, initial-scale=1", "canonical": "https://example.com/landing"},
+    "headings": [{"level": 1, "text": "Landing"}, {"level": 1, "text": "Another main heading"}, {"level": 3, "text": "Skipped a level"}],
+    "images": {"total": 3, "withAlt": 1, "missingAlt": 2, "emptyAlt": 0},
+    "scripts": ["https://www.googletagmanager.com/gtm.js?id=GTM-BAD999", "https://www.googletagmanager.com/gtm.js?id=GTM-BAD999"],
+    "resources": [
+      {"name": "https://example.com/app.js", "initiatorType": "script", "responseStatus": 200, "durationMs": 900},
+      {"name": "https://example.com/api/pricing", "initiatorType": "fetch", "responseStatus": 500, "durationMs": 2100},
+      {"name": "https://example.com/images/missing.png", "initiatorType": "img", "responseStatus": 404, "durationMs": 300},
+      {"name": "https://cdn.example.net/font.woff2", "initiatorType": "css", "responseStatus": null, "durationMs": 150}
+    ],
+    "vitals": {"lcp": 4200, "cls": 0.34, "inp": null, "fcp": 2600, "ttfb": 1500},
+    "console": {"capturedFromInjection": true, "installedAt": "2026-12-07T10:05:00.000Z", "entries": [
+      {"level": "error", "text": "TypeError: Cannot read properties of undefined (reading 'price')", "at": "2026-12-07T10:05:01.000Z"},
+      {"level": "error", "text": "Failed to load resource: the server responded with a status of 500", "at": "2026-12-07T10:05:02.000Z"},
+      {"level": "warn", "text": "A parser-blocking script was used", "at": "2026-12-07T10:05:03.000Z"}
+    ]},
+    "networkFailures": [],
+    "tracking": {
+      "gtmContainers": ["GTM-BAD999"], "gtmLoadCount": 2,
+      "ga4Ids": ["G-BAD12345"], "adsIds": [], "ga4Fired": false,
+      "meta": {"ids": [], "initCount": 0, "events": [], "fired": false},
+      "tiktok": {"ids": [], "fired": false},
+      "pinterest": {"ids": [], "fired": false},
+      "dataLayerPresent": true, "dataLayerEvents": [],
+      "consent": {"state": "unknown", "detail": ""}
+    }
+  }
+  </script>
+</body>
+</html>

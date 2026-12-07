@@ -1,0 +1,22 @@
+/* QA Lens by SyncOps — report page styles (v1.0.0). Screen view is the annotation editor; print view is the client artefact. */
+body { width: 100%; }
+.report-page { max-width: 960px; margin: 0 auto; padding: 16px; }
+.shot-wrap { position: relative; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; margin: 10px 0; }
+.shot-wrap img.shot { display: block; width: 100%; cursor: crosshair; }
+.pin-dot { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #34d399; color: #020617; border: 2px solid #020617; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.pin-list { margin: 0; padding-left: 22px; }
+.pin-item { margin: 10px 0; }
+.pin-item textarea { width: 100%; min-height: 52px; padding: 8px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; font-size: 13px; }
+.pin-item .pin-meta { font-size: 12px; color: #64748b; }
+table.vitals { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.vitals td, table.vitals th { padding: 6px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; }
+.mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; word-break: break-all; }
+.print-only { display: none; }
+@media print {
+  .no-print { display: none !important; }
+  .print-only { display: block; }
+  body { font-size: 12px; }
+  .report-page { max-width: none; padding: 0; }
+  .shot-wrap { overflow: visible; }
+  .pin-dot { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
